@@ -1,0 +1,27 @@
+{
+  "name": "agent-linkify",
+  "version": "0.1.0",
+  "description": "Turns bare Jira keys and repo#N pull request references in replies into links, on every surface.",
+  "userConfig": {
+    "jira_prefixes": {
+      "type": "string",
+      "title": "Jira project prefixes",
+      "description": "Comma-separated project prefixes, e.g. ABC,DEF: every KEY-123 in a reply links to the Jira URL below. Empty disables Jira linking."
+    },
+    "jira_url": {
+      "type": "string",
+      "title": "Jira URL template",
+      "description": "Jira link template containing {key}, e.g. https://yourcompany.atlassian.net/browse/{key}."
+    },
+    "pr_url": {
+      "type": "string",
+      "title": "Pull request URL template",
+      "description": "Pull request link template containing {repo} and {n}, e.g. https://bitbucket.org/yourworkspace/{repo}/pull-requests/{n} or https://github.com/yourorg/{repo}/pull/{n}. Empty disables repo#N linking."
+    },
+    "single_word_repos": {
+      "type": "string",
+      "title": "Single-word repositories",
+      "description": "Comma-separated single-word repo names that repo#N may reference; hyphenated names match by default, e.g. docs,api."
+    }
+  }
+}

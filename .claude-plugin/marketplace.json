@@ -1,0 +1,5 @@
+{
+  "name": "agent-linkify",
+  "owner": { "name": "Felipe Santos" },
+  "plugins": [{ "name": "agent-linkify", "source": "./" }]
+}
